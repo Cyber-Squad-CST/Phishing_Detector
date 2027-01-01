@@ -1,0 +1,54 @@
+{
+    "type": "url",
+    "target": "https://ranacodingapp.up.railway.app/",
+    "domain": "ranacodingapp.up.railway.app",
+    "ip": "153.52.255.120",
+    "score": 0,
+    "risk": "LOW",
+    "reasons": [],
+    "redirects": [
+        "https://ranacodingapp.up.railway.app/"
+    ],
+    "ssl": {
+        "issuer": "Let's Encrypt",
+        "subject": "*.up.railway.app",
+        "expires": "Feb 24 03:01:42 2027 GMT"
+    },
+    "dns": {
+        "A": [],
+        "MX": [],
+        "NS": [],
+        "TXT": []
+    },
+    "geo": {
+        "status": "success",
+        "country": "United States",
+        "regionName": "Illinois",
+        "city": "Chicago",
+        "isp": "Railway",
+        "org": "Railway"
+    },
+    "headers": {
+        "Cache-Control": "public, max-age=5",
+        "Content-Type": "application/json",
+        "Server": "railway-hikari",
+        "x-railway-fallback": "true",
+        "x-railway-request-id": "w44Mn0zwTOmHgssHV7rehQ",
+        "Content-Length": "101",
+        "Date": "Sun, 27 Dec 2026 18:22:55 GMT",
+        "x-hikari-trace": "sin1.98a6",
+        "x-railway-edge": "sin1",
+        "Connection": "keep-alive"
+    },
+    "vt": {
+        "malicious": 0,
+        "suspicious": 0,
+        "undetected": 0,
+        "harmless": 0,
+        "timeout": 0,
+        "confirmed_timeout": 0,
+        "failure": 0,
+        "type_unsupported": 0
+    },
+    "timestamp": "2026-12-28 00:23:01"
+}

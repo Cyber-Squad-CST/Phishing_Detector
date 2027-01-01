@@ -1,0 +1,24 @@
+{
+    "type": "url",
+    "target": "http://curl -sL https://raw.githubusercontent.com/jarvesusaram99/termux-hacklab/main/install.sh | bash",
+    "domain": "curl -sl https",
+    "ip": null,
+    "score": 25,
+    "risk": "LOW",
+    "reasons": [
+        "URL is very long",
+        "Insecure HTTP"
+    ],
+    "redirects": [],
+    "ssl": null,
+    "dns": {
+        "A": [],
+        "MX": [],
+        "NS": [],
+        "TXT": []
+    },
+    "geo": null,
+    "headers": {},
+    "vt": null,
+    "timestamp": "2026-12-28 00:21:59"
+}

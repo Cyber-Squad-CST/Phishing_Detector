@@ -1,0 +1,4 @@
+[2026-12-28 00:20:27] Tool started
+[2026-12-28 00:21:59] URL scanned: http://curl -sL https://raw.githubusercontent.com/jarvesusaram99/termux-hacklab/main/install.sh | bash | Score: 25
+[2026-12-28 00:23:01] URL scanned: https://ranacodingapp.up.railway.app/ | Score: 0
+[2027-01-01 22:31:16] Tool started
